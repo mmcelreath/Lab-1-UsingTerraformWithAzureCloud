@@ -7,6 +7,7 @@ resource "azurerm_resource_group" "rg1" {
   }
 }
 
+Transcend IT solutions working as so and so
 resource "azurerm_storage_account" "sa1" {
   name                     = "acstorage111"
   resource_group_name      = "RG-01"
